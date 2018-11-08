@@ -75,7 +75,7 @@
 
 #### Development in Python, Java, C, ...
 > <details>
-> > <summary>📖 show content about development </summary>
+> > <summary>📖 show content about development with newer languages </summary>
 > 
 > With the IDE solution I described above you just need to open a shell, enter one command ($ . tmux-startup myIDE), another one in vim to install the needed addons for code completion, intellisense, syntax checkers, debugger, ... (:PlugInstall) and maybe some other shell commands to install additional cool apps ($ sudo apt install cool-app).
 >
@@ -83,9 +83,9 @@
 > </details>
 
  
-#### Development Bash, Vimscript, AWK, ...
+#### Development in Bash, Vimscript, AWK, ...
 > <details>
-> > <summary>📖 show content about old languages </summary>
+> > <summary>📖 show content about development with older languages </summary>
 > 
 > Because many struggle with the peculiarities, cryptic nature or syntax rules of older languages like [Bash][402], [Vimscript][1402] or [AWK][302] I am going to provide you with the essential basics, including basic language structures, reference tables and links to other resources. This will allow you to use these tools efficiently and understand the scripts on your Linux computer or the snippets on other websites.
 > </details>
@@ -93,7 +93,7 @@
 
 #### Starting your own GitHub repository: Markdown and Git
 > <details>
-> > <summary>📖 show content about GitHub repositories</summary>
+> > <summary>📖 show content about creating own GitHub repositories</summary>
 > 
 > If you are working on GitHub you will probably need a basic understanding of [markdown][1002] and [git][702]. I will provide you with the essential basics, including use cases and links to other resources. 
 > </details>
@@ -101,7 +101,7 @@
 
 #### Some additional goodies: multi-user online strategy game
 > <details>
-> > <summary>📖 show content multi-user strategy game</summary>
+> > <summary>📖 show content about a multi-user strategy game</summary>
 > 
 > In my [springboot][1202] and [angular2][202] repositories you will find the code of a multi-user online strategy game. This was a student project at the University of Zurich. The server side code for the game is written in java with the springboot framework and the client side code in angular2. If you like, you can read the code, make your changes and host your solution on Heroku and Firebase.
 > </details>
