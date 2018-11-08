@@ -2,16 +2,19 @@
 
 
 ### 💖 Welcome Dear Friend!  
-> You are visiting the qoolixiloop helloworld wiki. Read on if you like to find out how you can profit from his repositories.  
+> You are visiting the qoolixiloop helloworld wiki. Read on if you like to find out how you can profit from his repositories. You will find links to my other repositories and wiki pages as well as a short description about it's content.  
 > Enjoy!  
 > :sparkles:
 
 
 ### ⏳ TL;DR 
-> 
->
->
->
+> This and all the linked repositories are about free, lightweight and efficient ways to develop applications. I provide you with resources, which are going to help you to flatten out the very steep learning curve that often goes hand in hand with open source software. Even though nearly everything may also work on other operating systems, the installation tips and some resources are solely bases on Linux Ubuntu.  
+> I will provide you with my IDE configuration for Tmux, Vim and Tmate, which allows you to get going within minutes and start working simultaneously on several projects, with serveral languages like Python, Java, Bash, C, ... do pair programming, profit from intellisense, code completion, automatic syntax checker and debugger.
+> Because what I provide you with is a multiwindow terminal solution with a whole bunch of low level options, you will need short and clear guidance to become quickly productive. The wiki pages will be of great help to accomplish that goal.
+> In case you are interested in language specific resources, especially about Vimscript, Bash, Java and Python you may take a look at the respective repositories and wiki pages.
+> In case you want to start your own first repository with wiki pages, you can found the essentials about Markdown and Git.
+> !yojne
+> :revolving_hearts:
 
 
 ### 🗄️ qoolixiloop's repositories
