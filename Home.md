@@ -2,8 +2,8 @@
 
 
 ### 💖 Welcome Dear Friend!  
-> you are visiting the qoolixiloop helloworld wiki. Read on if you like to find out how you can profit from his repositories.  
-> enjoy!  
+> You are visiting the qoolixiloop helloworld wiki. Read on if you like to find out how you can profit from his repositories.  
+> Enjoy!  
 > :sparkles:
 
 
@@ -95,7 +95,15 @@ provide you some links on my [python][1102], [java][802] and [c][502] repositori
 > <details>
 > > <summary>📖 show content </summary>
 > 
-> In my [springboot][1202] and [angular2][202] repositories you will find the code of a multimuser online strategy game. This was a student project at the University of Zurich. The server side code for the game is written in java springboot and the client side code in angular2. If you like can read the code, make your changes and host your solution on Heroku and Firebase.
+> In my [springboot][1202] and [angular2][202] repositories you will find the code of a multimuser online strategy game. This was a student project at the University of Zurich. The server side code for the game is written in java springboot and the client side code in angular2. If you like, you can read the code, make your changes and host your solution on Heroku and Firebase.
+> </details>
+
+
+#### About me
+> <details>
+> > <summary>📖 show content </summary>
+> 
+> There is one personal repositiory dedicated to [hiring][602], [colaboration][602] and [donations][602]. If you work in an HR department in Switzerland this will be the place, where you can find some sort of CV and contact information. In case you are a rich person, who likes my contributions and don't know what do do with all your money that's pouring in, this will be the place where you can find information about an empty bank account waiting for any kind of donation.
 > </details>
 
 --------
