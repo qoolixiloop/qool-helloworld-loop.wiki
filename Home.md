@@ -1,3 +1,74 @@
+# qool-helloworld-loop.wiki
+
+
+### 💖 Welcome Dear Friend!  
+* you are visiting the qoolixiloop helloworld wiki 
+* read on if you like to find out how you can profit from his repositories
+* enjoy!
+* :sparkles:
+
+
+### ⏳ TL;DR 
+> 
+>
+>
+>
+
+### 🗄️ qoolixiloop's repositories
+
+#### IDE with Tmux, Vim and Tmate
+Would you like to have an all in one, highly organised IDE, where you can
+develop your apps simultaneously in different languages, pairprogram, and evenhave dozens of files open in a structured way. Then you should try out a highly effective solution with [tmux][10] [vim][20] and [tmate][30].
+
+Because those tools can do way too much on a relatively low level, I am going to help you to get going in minutes. In case you are on Linux Ubuntu, all you need is a folder ([.vim][21]) a configuration file ([.vimrc][22]) a startup script ([tmux-startup][11]) and some shell commands (sudo apt install cool-apps).
+
+Because your IDE will run in a shell terminal you won't have much of a GUI, instead of mouse clicking you will use unbelievably efficient keystrokes. Again there are way too many ways of doing stuff, that's why I am going to give you the few you need to get going in minutes.
+
+#### Development in Python, Java, Bash, Vimscript, ...
+With the IDE solution I described above you just need to fire up a shell enter
+one command (. tmux-startup myIDE), one vim command to install the needed add
+ons for code completion, intellisense, syntax checkers, debugger, ... (:PlugInstall) and maybe some other shell commands to install additional cool apps (sudo apt install cool-app).
+
+Because many struggle with the peculiarities, cryptic nature or syntax rules of shell [Bash][41] and of [Vimscript][51] I am going to provide you with the basics, including basic language structures, reference tables and links to other resources to get you going in minutes.
+
+#### Markdown and Git
+If you are working on GitHub you will probably need a basic understanding of [markdown][61] and [git][71]. I will give you the basic, including use cases and links to other resources.
+
+#### Some additional goodies: Multiuser online strategy game
+This was a student project at the University of Zurich. The server side of the
+game is written in Java Springboot and the client side code in Angular2. You
+can learn the code, make your improvements and host your solution on Heroku and Firebase.
+
+<details>
+<summary>📖  list of repositories </summary>
+
+
+[1]: http://google.com/        "qool-angular2-loop"
+[2]:   "qool-angular2-loop.wiki"
+[3]:   "qool-awk-loop"
+[4]:   "qool-awk-loop.wiki"
+[5]:   "qool-bash-loop"
+[6]:   "qool-bash-loop.wiki"
+
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <div class="wrap">
 
 -   [Video Guides](https://www.youtube.com/githubguides)
