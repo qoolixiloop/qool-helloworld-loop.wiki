@@ -2,11 +2,9 @@
 
 
 ### 💖 Welcome Dear Friend!  
-* you are visiting the qoolixiloop helloworld wiki 
-* read on if you like to find out how you can profit   
-  from his repositories
-* enjoy!
-* :sparkles:
+> you are visiting the qoolixiloop helloworld wiki. Read on if you like to find out how you can profit from his repositories.  
+> enjoy!  
+> :sparkles:
 
 
 ### ⏳ TL;DR 
@@ -53,58 +51,55 @@
 > </details>
 
 
- #### IDE with Tmux, Vim and Tmate
+#### IDE with Tmux, Vim and Tmate
 > <details>
 > > <summary>📖 show content </summary>
 >
-> Would you like to have an all in one, highly organised IDE, where you can
-> develop your apps simultaneously in different languages, pairprogram, and even have dozens of files open in a  structured way. Then you should try out a highly effective solution with [tmux][10] [vim][20] and [tmate][30].
+> Would you like to have an all in one, highly organised IDE, where you can develop your apps simultaneously in different languages, pairprogram, and even have dozens of files open in a  structured way. Then you should try out a highly effective solution with [tmux][1302], [vim][1402] and [tmate][1302].
 > 
-> Because those tools can do way too much on a relatively low level, I am going to help you to get going in minutes. In case you are on Linux Ubuntu, all you need is a folder ([.vim][21]) a configuration file ([.vimrc][22]) a startup script ([tmux-startup][11]) and some shell commands (sudo apt install cool-apps).
+> Because those tools can do way too much on a relatively low level, I am going to help you to get going in minutes. In case you are on Linux Ubuntu, all you need is a folder ([.vim][1401]) a configuration file ([.vimrc][1501]) a startup script ([tmux-startup][1301]) and some shell commands to install cool apps ($ sudo apt install cool-apps).
 > 
-> Because your IDE will run in a shell terminal you won't have much of a GUI, instead of mouse clicking you will use unbelievably efficient keystrokes. Again there are way too many ways of doing stuff, that's why I am going to give you the few you need to get going in minutes.
+> Because your IDE will run in a shell terminal you won't have much of a GUI, instead of mouse clicking you will use unbelievably efficient keystrokes. Again, there are way too many ways of being overwhelmed by the options offered to do your work. That's why I am going to give you those you need to get going in minutes.
 >
 > </details>
 
 
- #### Development in Python, Java, Bash, Vimscript, ...
+#### Development in Python, Java, C, ...
 > <details>
 > > <summary>📖 show content </summary>
 > 
-> With the IDE solution I described above you just need to fire up a shell enter
-> one command (. tmux-startup myIDE), one vim command to install the needed add
-> ons for code completion, intellisense, syntax checkers, debugger, ... (:PlugInstall) and maybe some other shell commands to install additional cool apps (sudo apt install cool-app).
+> With the IDE solution I described above you just need to open a shell, enter one command ($ . tmux-startup myIDE), another one in vim to install the needed addons for code completion, intellisense, syntax checkers, debugger, ... (:PlugInstall) and maybe some other shell commands to install additional cool apps ($ sudo apt install cool-app).
+>
+> Because there are already a lot of good pages covering the languages, I will
+provide you some links on my [python][1102], [java][802] and [c][502] repositories. And you will find some scripts and instruction on how to compile and run your code on your shell.
+> </details>
+
+ 
+#### Development Bash, Vimscript, AWK, ...
+> <details>
+> > <summary>📖 show content </summary>
 > 
-> Because many struggle with the peculiarities, cryptic nature or syntax rules of shell [Bash][41] and of [Vimscript][51] I am going to provide you with the basics, including basic language structures, reference tables and links to other resources to get you going in minutes.
+> Because many struggle with the peculiarities, cryptic nature or syntax rules of older languages like [Bash][402], [Vimscript][1402] or [AWK][302] I am going to provide you with the basics, including basic language structures, reference tables and links to other resources. This will allow you to use these tools efficiently and understand the scripts on your linux machine or the snippets on other sites.
 > </details>
 
 
- #### Markdown and Git
+#### Markdown and Git
 > <details>
 > > <summary>📖 show content </summary>
 > 
-> If you are working on GitHub you will probably need a basic understanding of [markdown][61] and [git][71]. I will give you the basic, including use cases and links to other resources.
+> If you are working on GitHub you will probably need a basic understanding of [markdown][1002] and [git][702]. I will provide you with the basics, including use cases and links to other resources. 
 > </details>
 
 
- #### Some additional goodies: multiuser online strategy game
+#### Some additional goodies: multiuser online strategy game
 > <details>
 > > <summary>📖 show content </summary>
 > 
-> This was a student project at the University of Zurich. The server side of the
-> game is written in Java Springboot and the client side code in Angular2. You
-> can learn the code, make your improvements and host your solution on Heroku and Firebase.
+> In my [springboot][1202] and [angular2][202] repositories you will find the code of a multimuser online strategy game. This was a student project at the University of Zurich. The server side code for the game is written in java springboot and the client side code in angular2. If you like can read the code, make your changes and host your solution on Heroku and Firebase.
 > </details>
 
 --------
-<img src="https://assets-cdn.github.com/images/icons/emoji/unicode/2728.png" 
-width="40" height="40">
- &emsp; &ensp; &nbsp; &ensp; &emsp;qoolixiloop &emsp; &ensp; &nbsp; &ensp; &emsp;
-<img src="https://assets-cdn.github.com/images/icons/emoji/unicode/1f42b.png" 
-width="40" height="40">
- &emsp; &ensp; &nbsp; &ensp; &emsp;8. Nov. 2018 &emsp; &ensp; &nbsp; &ensp; &emsp;
-<img src="https://assets-cdn.github.com/images/icons/emoji/unicode/1f4a5.png" 
-width="40" height="40">
+qoolixiloop, 8. Nov. 2018
 
 
 
