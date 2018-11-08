@@ -3,7 +3,8 @@
 
 ### 💖 Welcome Dear Friend!  
 * you are visiting the qoolixiloop helloworld wiki 
-* read on if you like to find out how you can profit from his repositories
+* read on if you like to find out how you can profit   
+  from his repositories
 * enjoy!
 * :sparkles:
 
@@ -17,8 +18,8 @@
 
 ### 🗄️ qoolixiloop's repositories
 > <details>
-> <summary>📖  list of repositories </summary>
->
+> > <summary>📖  list of repositories </summary>
+> 
 > [qool-helloworld-loop][101]   
 > [qool-helloworld-loop.wiki][102]   
 > [qool-angular2-loop][201]   
@@ -52,22 +53,23 @@
 > </details>
 
 
-1. #### IDE with Tmux, Vim and Tmate
+ #### IDE with Tmux, Vim and Tmate
 > <details>
->                       <summary>📖 show content </summary>
-> 
+> > <summary>📖 show content </summary>
+>
 > Would you like to have an all in one, highly organised IDE, where you can
-> develop your apps simultaneously in different languages, pairprogram, and evenhave dozens of files open in a structured way. Then you should try out a highly effective solution with [tmux][10] [vim][20] and [tmate][30].
+> develop your apps simultaneously in different languages, pairprogram, and even have dozens of files open in a  structured way. Then you should try out a highly effective solution with [tmux][10] [vim][20] and [tmate][30].
 > 
 > Because those tools can do way too much on a relatively low level, I am going to help you to get going in minutes. In case you are on Linux Ubuntu, all you need is a folder ([.vim][21]) a configuration file ([.vimrc][22]) a startup script ([tmux-startup][11]) and some shell commands (sudo apt install cool-apps).
 > 
 > Because your IDE will run in a shell terminal you won't have much of a GUI, instead of mouse clicking you will use unbelievably efficient keystrokes. Again there are way too many ways of doing stuff, that's why I am going to give you the few you need to get going in minutes.
+>
 > </details>
 
 
-2. #### Development in Python, Java, Bash, Vimscript, ...
+ #### Development in Python, Java, Bash, Vimscript, ...
 > <details>
-> <summary>📖 show content </summary>
+> > <summary>📖 show content </summary>
 > 
 > With the IDE solution I described above you just need to fire up a shell enter
 > one command (. tmux-startup myIDE), one vim command to install the needed add
@@ -77,17 +79,17 @@
 > </details>
 
 
-3. #### Markdown and Git
+ #### Markdown and Git
 > <details>
-> <summary>📖 show content </summary>
+> > <summary>📖 show content </summary>
 > 
 > If you are working on GitHub you will probably need a basic understanding of [markdown][61] and [git][71]. I will give you the basic, including use cases and links to other resources.
 > </details>
 
 
-4. #### Some additional goodies: Multiuser online strategy game
+ #### Some additional goodies: multiuser online strategy game
 > <details>
-> <summary>📖 show content </summary>
+> > <summary>📖 show content </summary>
 > 
 > This was a student project at the University of Zurich. The server side of the
 > game is written in Java Springboot and the client side code in Angular2. You
@@ -97,10 +99,10 @@
 --------
 <img src="https://assets-cdn.github.com/images/icons/emoji/unicode/2728.png" 
 width="40" height="40">
- &emsp; &ensp; &nbsp; &nbsp; &nbsp;qoolixiloop &emsp; &ensp; &nbsp; &nbsp; &nbsp;
+ &emsp; &ensp; &nbsp; &ensp; &emsp;qoolixiloop &emsp; &ensp; &nbsp; &ensp; &emsp;
 <img src="https://assets-cdn.github.com/images/icons/emoji/unicode/1f42b.png" 
 width="40" height="40">
- &emsp; &ensp; &nbsp; &nbsp; &nbsp;8. Nov. 2018 &emsp; &ensp; &nbsp; &nbsp; &nbsp;
+ &emsp; &ensp; &nbsp; &ensp; &emsp;8. Nov. 2018 &emsp; &ensp; &nbsp; &ensp; &emsp;
 <img src="https://assets-cdn.github.com/images/icons/emoji/unicode/1f4a5.png" 
 width="40" height="40">
 
