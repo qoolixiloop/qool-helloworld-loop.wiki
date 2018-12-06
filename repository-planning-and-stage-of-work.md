@@ -10,7 +10,7 @@
 💙 low priority, looks good (e.g. small layout changes)  
 💛 medium priority, looks good (e.g. links must be checked)  
 🧡 medium priority,  (e.g. section or page needs to be added)  
-💜 high priority, visible bugs, fix needed (e.g. content not loading, button hierachy wrong)  
+💜 high priority, visible bugs, fix needed (e.g. content not loading, button hierarchy wrong)  
 💓 high priority, visibly unfinished, urgend fix needed (e.g. coming soon, instead of ???)  
 
 
@@ -247,7 +247,7 @@
 
 
 [1006] https://github.com/qoolixiloop/qool-markdown-loop/wiki/add-a-youtube-video
-💓 Wiki Page: unfinished  
+💓Wiki Page: unfinished  
 💓Pictures Loading: no  
 💓Code Loading: no  
 💓Buttons work: no  
@@ -256,52 +256,81 @@
 ===========  
 
 [1101] https://github.com/qoolixiloop/qool-python-loop "qool-python-loop"  
+💓Code Readme: Just Template, with '???'  
 
 
 [1102] https://github.com/qoolixiloop/qool-python-loop/wiki "qool-python-loop/wiki"  
 💙Wiki Home: General Home page, no additions  
+🖤Pages: none  
 
 ===========  
 
 [1201] https://github.com/qoolixiloop/qool-springboot-loop "qool-springboot-loop"  
+💓Code Readme: Just Template, with '???'  
 
 
 [1202] https://github.com/qoolixiloop/qool-springboot-loop/wiki "qool-springboot-loop/wiki"  
 💙Wiki Home: General Home page, no additions  
+🖤Pages: none  
 
 ===========  
 
 [1301] https://github.com/qoolixiloop/qool-tmux-loop "qool-tmux-loop"  
+💚Readme Page: looks very good, works as intended  
+💚Pictures Loading: yes  
+💚Buttons work: yes  
+💛Links work: not checked  
 
 
 [1302] https://github.com/qoolixiloop/qool-tmux-loop/wiki "qool-tmux-loop/wiki"  
 💙Wiki Home: General Home page, no additions  
 
 [1303] https://github.com/qoolixiloop/qool-tmux-loop/wiki/pair-programming-with-tmate  
+💓Wiki Page: unfinished  
+💓Pictures Loading: no pictures yet  
+💓YouTube video loading: no  
+💚Buttons work: yes  
+💛Links work: not checked  
 
 
 [1304] https://github.com/qoolixiloop/qool-tmux-loop/wiki/tmux-cheet-sheet  
+💓Wiki Page: unfinished  
+💓Pictures Loading: no pictures yet  
+💚Buttons work: yes  
+💛Links work: not checked  
 
 
 [1305] https://github.com/qoolixiloop/qool-tmux-loop/wiki/tmux-start-up-script  
+💚Wiki Page: looks very good, works as intended  
+💚Pictures Loading: yes  
+💚Buttons work: yes  
+💛Links work: not checked  
 
 ===========  
 
 [1401] https://github.com/qoolixiloop/qool-vim-loop "qool-vim-loop"  
+💚Readme Page: looks very good, works as intended  
+💚Buttons work: yes  
+💛Links work: not checked  
 
 
 [1402] https://github.com/qoolixiloop/qool-vim-loop/wiki "qool-vim-loop/wiki"  
 💙Wiki Home: General Home page, no additions  
+🖤Pages: none  
 
 ===========  
 
 [1501] https://github.com/qoolixiloop/qool-.vimrc-loop "qool-.vimrc-loop"  
+💚Readme Page: looks very good, works as intended  
+💚Buttons work: yes  
+💛Links work: not checked  
 
 
 [1502] https://github.com/qoolixiloop/qool-.vimrc-loop/wiki "qool-.vimrc-loop/wiki"  
 💙Wiki Home: General Home page, no additions  
 
 [1503] https://github.com/qoolixiloop/qool-.vimrc-loop/wiki/My-.vimrc-configruation-file-explained-in-detail
+🧡Wiki Page: Coming soon and About Me.  
 
 ===========  
 
