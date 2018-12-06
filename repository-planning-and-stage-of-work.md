@@ -72,16 +72,16 @@
 
 [403] https://github.com/qoolixiloop/qool-bash-loop/wiki/bash-script-to-learn-from-example  
 💚 Wiki Page: looks very good, works as intended  
-💚Pictures Loading: yes  
-💚Code Loading: yes  
+💚Pictures loading: yes  
+💚Code loading: yes  
 💚Buttons work: yes  
 💛Links work: not checked  
 
 
 [404] https://github.com/qoolixiloop/qool-bash-loop/wiki/bash-script-template  
 💚 Wiki Page: looks very good, works as intended  
-💚Pictures Loading: yes  
-💚Code Loading: yes  
+💚Pictures loading: yes  
+💚Code loading: yes  
 💚Buttons work: yes  
 💛Links work: not checked  
 
@@ -96,8 +96,8 @@
 
 [407] https://github.com/qoolixiloop/qool-bash-loop/wiki/learn-bash-by-example,-read-from-and-write-to-files-line-by-line  
 💚 Wiki Page: looks very good, works as intended  
-💚Pictures Loading: yes  
-💚Code Loading: yes  
+💚Pictures loading: yes  
+💚Code loading: yes  
 💚Buttons work: yes  
 💛Links work: not checked  
 
@@ -136,16 +136,16 @@
 
 [703] https://github.com/qoolixiloop/qool-git-loop/wiki/a-.gitignore-template  
 💚 Wiki Page: looks very good, works as intended  
-💚Pictures Loading: yes  
-💚Code Loading: yes  
+💚Pictures loading: yes  
+💚Code loading: yes  
 💚Buttons work: yes  
 💛Links work: not checked  
 
 
 [704] https://github.com/qoolixiloop/qool-git-loop/wiki/commands-and-graphical-representation  
 💚 Wiki Page: looks very good, works as intended  
-💚Pictures Loading: yes  
-💚Code Loading: yes  
+💚Pictures loading: yes  
+💚Code loading: yes  
 💚Buttons work: yes  
 💛Links work: not checked  
 
@@ -172,19 +172,19 @@
 
 
 [903] https://github.com/qoolixiloop/qool-linux-loop/wiki/sed-in-a-nutshell  
-💓Wiki Page: looks very good, works as intended  
+💓Wiki Page:unfinished  
 💓Sections unfinished  
-💓Pictures Loading: no  
-💓Code Loading: no  
+💓Pictures loading: no  
+💓Code loading: no  
 💓Buttons work: no  
 💓Links work: no  
 
 
 [904] https://github.com/qoolixiloop/qool-linux-loop/wiki/bash-script-with-sed-to-learn-from-example  
-💓Wiki Page: looks very good, works as intended  
+💓Wiki Page: unfinished  
 💓Sections unfinished  
-💓Pictures Loading: no  
-💓Code Loading: no  
+💓Pictures loading: no  
+💓Code loading: no  
 💓Buttons work: no  
 💓Links work: no  
 
@@ -192,16 +192,16 @@
 [905] https://github.com/qoolixiloop/qool-linux-loop/wiki/grep-in-a-nutshell  
 💚 Wiki Page: looks very good, works as intended  
 💜Layout: e.g. Icons part of tables  
-💚Pictures Loading: yes  
-💚Code Loading: yes  
+💚Pictures loading: yes  
+💚Code loading: yes  
 💚Buttons work: yes  
 💛Links work: not checked  
 
 
 [906] https://github.com/qoolixiloop/qool-linux-loop/wiki/bash-script-with-grep-to-learn-from-example  
 💓 Wiki Page: unfinished  
-💓Pictures Loading: no  
-💓Code Loading: no  
+💓Pictures loading: no  
+💓Code loading: no  
 💓Buttons work: no  
 💓Links work: no  
 
@@ -213,8 +213,8 @@
 [908] https://github.com/qoolixiloop/qool-linux-loop/wiki/regex-cheetsheet
 💚Wiki Page: looks very good, works as intended  
 💜Layout: e.g. Icons part of tables  
-💚Pictures Loading: yes  
-💚Code Loading: yes  
+💚Pictures loading: yes  
+💚Code loading: yes  
 💚Buttons work: yes  
 💛Links work: not checked  
 
@@ -224,8 +224,8 @@
 [1001] https://github.com/qoolixiloop/qool-markdown-loop "qool-markdown-loop"  
 💚Readme Page: looks very good, works as intended  
 💜Layout: e.g. Icons part of tables  
-💚Pictures Loading: yes  
-💚Code Loading: yes  
+💚Pictures loading: yes  
+💚Code loading: yes  
 💚Buttons work: yes  
 💛Links work: not checked  
 
@@ -242,7 +242,7 @@
 
 [1004] https://github.com/qoolixiloop/qool-markdown-loop/wiki/add-paypal-button  
 💚 Wiki Page: looks very good, works as intended  
-💚Pictures Loading: yes  
+💚Pictures loading: yes  
 💚Code with syntax highlighting: yes  
 💚Buttons work: yes  
 💛Links work: not checked  
@@ -250,7 +250,7 @@
 
 [1005] https://github.com/qoolixiloop/qool-markdown-loop/wiki/add-images  
 💚 Wiki Page: looks very good, works as intended  
-💚Pictures Loading: yes  
+💚Pictures loading: yes  
 💚Code with syntax highlighting: yes  
 💚Buttons work: yes  
 💛Links work: not checked  
@@ -258,8 +258,8 @@
 
 [1006] https://github.com/qoolixiloop/qool-markdown-loop/wiki/add-a-youtube-video
 💓Wiki Page: unfinished  
-💓Pictures Loading: no  
-💓Code Loading: no  
+💓Pictures loading: no  
+💓Code loading: no  
 💓Buttons work: no  
 💓Links work: no  
 
@@ -290,7 +290,7 @@
 
 [1301] https://github.com/qoolixiloop/qool-tmux-loop "qool-tmux-loop"  
 💚Readme Page: looks very good, works as intended  
-💚Pictures Loading: yes  
+💚Pictures loading: yes  
 💚Buttons work: yes  
 💛Links work: not checked  
 
@@ -298,24 +298,25 @@
 [1302] https://github.com/qoolixiloop/qool-tmux-loop/wiki "qool-tmux-loop/wiki"  
 💙Wiki Home: General Home page, no additions  
 
+
 [1303] https://github.com/qoolixiloop/qool-tmux-loop/wiki/pair-programming-with-tmate  
-💓Wiki Page: unfinished  
-💓Pictures Loading: no pictures yet  
-💓YouTube video loading: no  
+💚Wiki Page: looks very good, works as intended  
+💚Pictures loading: yes  
+💚YouTube video loading: no  
 💚Buttons work: yes  
 💛Links work: not checked  
 
 
 [1304] https://github.com/qoolixiloop/qool-tmux-loop/wiki/tmux-cheet-sheet  
 💓Wiki Page: unfinished  
-💓Pictures Loading: no pictures yet  
+💓Pictures loading: no pictures yet  
 💚Buttons work: yes  
 💛Links work: not checked  
 
 
 [1305] https://github.com/qoolixiloop/qool-tmux-loop/wiki/tmux-start-up-script  
 💚Wiki Page: looks very good, works as intended  
-💚Pictures Loading: yes  
+💚Pictures loading: yes  
 💚Buttons work: yes  
 💛Links work: not checked  
 
