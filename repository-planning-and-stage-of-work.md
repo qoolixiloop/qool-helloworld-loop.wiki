@@ -1,207 +1,202 @@
 <h1 align="center"> qool-helloworld-loop.wiki </h1>
-<h2 align="center"> Planning of all GitHub Repositories and Sites </h2>
+<h2 align="center"> Planning and Stage of Work of all qoolixiloop GitHub Repositories and Sites </h2>
 
 
-**Color Code**
-💫 whole page finished
-🖤 not yet started
-💚 very low priority, looks very good
-💙 low priority, looks good (e.g. small layout changes)
-💛 medium priority, looks good (e.g. links must be checked)
-🧡 medium priority,  (e.g. section or page needs to be added)
-💜 high priority, visible bugs, fix needed (e.g. content not loading, button hierachy wrong)
-💓 high priority, visibly unfinished, urgend fix needed (e.g. coming soon, instead of ???)
+**Color Code**  
 
+💫 whole page finished  
+🖤 not yet started  
+💚 very low priority, looks very good  
+💙 low priority, looks good (e.g. small layout changes)  
+💛 medium priority, looks good (e.g. links must be checked)  
+🧡 medium priority,  (e.g. section or page needs to be added)  
+💜 high priority, visible bugs, fix needed (e.g. content not loading, button hierachy wrong)  
+💓 high priority, visibly unfinished, urgend fix needed (e.g. coming soon, instead of ???)  
 
-**Repositories/Webpages**
-[101]: https://github.com/qoolixiloop/qool-helloworld-loop "qool-helloworld-loop"
-💓Code Readme: Just Template, with '???'
 
+**Repositories/Webpages**  
 
-[102]: https://github.com/qoolixiloop/qool-helloworld-loop/wiki "qool-helloworld-loop.wiki"
-💙Wiki Home: General Home page, no additions
-Pages: none
+[101] https://github.com/qoolixiloop/qool-helloworld-loop "qool-helloworld-loop"  
+💓Code Readme: Just Template, with '???'  
 
 
-[103]: https://github.com/qoolixiloop/qool-helloworld-loop/wiki/repository-planning-and-stage-of-work
-💙Wiki Page: Needs updating from time to time
+[102] https://github.com/qoolixiloop/qool-helloworld-loop/wiki "qool-helloworld-loop.wiki"  
+💙Wiki Home: General Home page, no additions  
+Pages: none  
 
 
-[201]: https://github.com/qoolixiloop/qool-angular2-loop "qool-angular2-loop"
-💓Code Readme: Just Template, with '???'
+[103] https://github.com/qoolixiloop/qool-helloworld-loop/wiki/repository-planning-and-stage-of-work  
+💙Wiki Page: Needs updating from time to time  
 
 
-[202]: https://github.com/qoolixiloop/qool-angular2-loop/wiki "qool-angular2-loop.wiki"
-💙Wiki Home: General Home page, no additions
+[201] https://github.com/qoolixiloop/qool-angular2-loop "qool-angular2-loop"  
+💓Code Readme: Just Template, with '???'  
 
 
-[301]: https://github.com/qoolixiloop/qool-awk-loop "qool-awk-loop"
-💓Code Readme: Just Template, with '???'
+[202] https://github.com/qoolixiloop/qool-angular2-loop/wiki "qool-angular2-loop.wiki"  
+💙Wiki Home: General Home page, no additions  
 
 
-[302]: https://github.com/qoolixiloop/qool-awk-loop/wiki "wikiqool-awk-loop.wiki"
-💙Wiki Home: General Home page, no additions
+[301] https://github.com/qoolixiloop/qool-awk-loop "qool-awk-loop"  
+💓Code Readme: Just Template, with '???'  
 
 
-[303]: https://github.com/qoolixiloop/qool-awk-loop/wiki/awk-cheet-sheet
-🧡Wiki Page: Coming soon and About Me.
+[302] https://github.com/qoolixiloop/qool-awk-loop/wiki "wikiqool-awk-loop.wiki"  
+💙Wiki Home: General Home page, no additions  
 
 
-[304]: https://github.com/qoolixiloop/qool-awk-loop/wiki/bash-script-with-awk-to-learn-from-example
-🧡Wiki Page: Coming soon and About Me.
+[303] https://github.com/qoolixiloop/qool-awk-loop/wiki/awk-cheet-sheet  
+🧡Wiki Page: Coming soon and About Me.  
 
 
-[401]: https://github.com/qoolixiloop/qool-bash-loop "qool-bash-loop"
-💓Code Readme: Just Template, with '???'
+[304] https://github.com/qoolixiloop/qool-awk-loop/wiki/bash-script-with-awk-to-learn-from-example  
+🧡Wiki Page: Coming soon and About Me.  
 
-[402]: https://github.com/qoolixiloop/qool-bash-loop/wiki "wikiqool-bash-loop.wiki"
-💙Wiki Home: General Home page, no additions
 
-[403]: https://github.com/qoolixiloop/qool-bash-loop/wiki/bash-script-to-learn-from-example
-💚 Wiki Page: looks very good, works as intended
-💚Pictures Loading: yes
-💚Code Loading: yes
-💚Buttons work: yes
-💛Links work: not checked
+[401] https://github.com/qoolixiloop/qool-bash-loop "qool-bash-loop"  
+💓Code Readme: Just Template, with '???'  
 
+[402] https://github.com/qoolixiloop/qool-bash-loop/wiki "wikiqool-bash-loop.wiki"  
+💙Wiki Home: General Home page, no additions  
 
-[404]: https://github.com/qoolixiloop/qool-bash-loop/wiki/bash-script-template
-💚 Wiki Page: looks very good, works as intended
-💚Pictures Loading: yes
-💚Code Loading: yes
-💚Buttons work: yes
-💛Links work: not checked
+[403] https://github.com/qoolixiloop/qool-bash-loop/wiki/bash-script-to-learn-from-example  
+💚 Wiki Page: looks very good, works as intended  
+💚Pictures Loading: yes  
+💚Code Loading: yes  
+💚Buttons work: yes  
+💛Links work: not checked  
 
-[405]: https://github.com/qoolixiloop/qool-bash-loop/wiki/bash-scripting-cheetsheet
-🧡Wiki Page: Everything prepared, content (table with chapters and links) not started yet
-🧡Table: not started
 
-[406]: https://github.com/qoolixiloop/qool-bash-loop/wiki/bash-scripting-reference-cards
-💚Wiki Page: looks very good, works as intended
-💚Tables: finished
+[404] https://github.com/qoolixiloop/qool-bash-loop/wiki/bash-script-template  
+💚 Wiki Page: looks very good, works as intended  
+💚Pictures Loading: yes  
+💚Code Loading: yes  
+💚Buttons work: yes  
+💛Links work: not checked  
 
+[405] https://github.com/qoolixiloop/qool-bash-loop/wiki/bash-scripting-cheetsheet  
+🧡Wiki Page: Everything prepared, content (table with chapters and links) not started yet  
+🧡Table: not started  
 
-[501]: https://github.com/qoolixiloop/qool-c-loop "qool-c-loop"
+[406] https://github.com/qoolixiloop/qool-bash-loop/wiki/bash-scripting-reference-cards  
+💚Wiki Page: looks very good, works as intended  
+💚Tables: finished  
 
 
+[501] https://github.com/qoolixiloop/qool-c-loop "qool-c-loop"  
 
-[502]: https://github.com/qoolixiloop/qool-c-loop/wiki "qool-c-loop/wiki"
-💙Wiki Home: General Home page, no additions
 
+[502] https://github.com/qoolixiloop/qool-c-loop/wiki "qool-c-loop/wiki"  
+💙Wiki Home: General Home page, no additions  
 
 
-[601]: https://github.com/qoolixiloop/qool-cv-loop "qool-cv-loop"
+[601] https://github.com/qoolixiloop/qool-cv-loop "qool-cv-loop"  
 
 
-[602]: https://github.com/qoolixiloop/qool-cv-loop/wiki "qool-cv-loop/wiki"
-💙Wiki Home: General Home page, no additions
+[602] https://github.com/qoolixiloop/qool-cv-loop/wiki "qool-cv-loop/wiki"  
+💙Wiki Home: General Home page, no additions  
 
 
-[701]: https://github.com/qoolixiloop/qool-git-loop "qool-git-loop"
+[701] https://github.com/qoolixiloop/qool-git-loop "qool-git-loop"  
 
 
-[702]: https://github.com/qoolixiloop/qool-git-loop/wiki "qool-git-loop/wiki"
-💙Wiki Home: General Home page, no additions
+[702] https://github.com/qoolixiloop/qool-git-loop/wiki "qool-git-loop/wiki"  
+💙Wiki Home: General Home page, no additions  
 
 
-[801]: https://github.com/qoolixiloop/qool-java-loop "qool-java-loop"
+[703] https://github.com/qoolixiloop/qool-git-loop/wiki/a-.gitignore-template  
 
 
-[802]: https://github.com/qoolixiloop/qool-java-loop/wiki "qool-java-loop/wiki"
-💙Wiki Home: General Home page, no additions
+[704] https://github.com/qoolixiloop/qool-git-loop/wiki/commands-and-graphical-representation  
 
 
-[901]: https://github.com/qoolixiloop/qool-linux-loop "qool-linux-loop"
+[801] https://github.com/qoolixiloop/qool-java-loop "qool-java-loop"  
 
 
-[902]: https://github.com/qoolixiloop/qool-linux-loop/wiki "qool-linux-loop/wiki"
-💙Wiki Home: General Home page, no additions
+[802] https://github.com/qoolixiloop/qool-java-loop/wiki "qool-java-loop/wiki"  
+💙Wiki Home: General Home page, no additions  
 
 
-[1001]: https://github.com/qoolixiloop/qool-markdown-loop "qool-markdown-loop"
+[901] https://github.com/qoolixiloop/qool-linux-loop "qool-linux-loop"  
 
 
-[1002]: https://github.com/qoolixiloop/qool-markdown-loop/wiki "qool-markdown-loop/wiki"
-💙Wiki Home: General Home page, no additions
+[902] https://github.com/qoolixiloop/qool-linux-loop/wiki "qool-linux-loop/wiki"  
+💙Wiki Home: General Home page, no additions  
 
 
-[1101]: https://github.com/qoolixiloop/qool-python-loop "qool-python-loop"
+[903] https://github.com/qoolixiloop/qool-linux-loop/wiki/sed-in-a-nutshell  
 
 
-[1102]: https://github.com/qoolixiloop/qool-python-loop/wiki "qool-python-loop/wiki"
-💙Wiki Home: General Home page, no additions
+[904] https://github.com/qoolixiloop/qool-linux-loop/wiki/bash-script-with-sed-to-learn-from-example  
 
 
-[1201]: https://github.com/qoolixiloop/qool-springboot-loop "qool-springboot-loop"
+[905] https://github.com/qoolixiloop/qool-linux-loop/wiki/grep-in-a-nutshell  
 
 
-[1202]: https://github.com/qoolixiloop/qool-springboot-loop/wiki "qool-springboot-loop/wiki"
-💙Wiki Home: General Home page, no additions
+[906] https://github.com/qoolixiloop/qool-linux-loop/wiki/bash-script-with-grep-to-learn-from-example  
 
 
-[1301]: https://github.com/qoolixiloop/qool-tmux-loop "qool-tmux-loop"
+[907] https://github.com/qoolixiloop/qool-linux-loop/wiki/cut-in-a-nutshell  
 
 
-[1302]: https://github.com/qoolixiloop/qool-tmux-loop/wiki "qool-tmux-loop/wiki"
-💙Wiki Home: General Home page, no additions
+[1001] https://github.com/qoolixiloop/qool-markdown-loop "qool-markdown-loop"  
 
 
-[1401]: https://github.com/qoolixiloop/qool-vim-loop "qool-vim-loop"
+[1002] https://github.com/qoolixiloop/qool-markdown-loop/wiki "qool-markdown-loop/wiki"  
+💙Wiki Home: General Home page, no additions  
 
 
-[1402]: https://github.com/qoolixiloop/qool-vim-loop/wiki "qool-vim-loop/wiki"
-💙Wiki Home: General Home page, no additions
+[1003] https://github.com/qoolixiloop/qool-markdown-loop/wiki/browser-navigation-with-grip-running  
 
 
-[1501]: https://github.com/qoolixiloop/qool-.vimrc-loop "qool-.vimrc-loop"
+[1004] https://github.com/qoolixiloop/qool-markdown-loop/wiki/add-paypal-button  
 
 
-[1502]: https://github.com/qoolixiloop/qool-.vimrc-loop/wiki "qool-.vimrc-loop/wiki"
-💙Wiki Home: General Home page, no additions
+[1005] https://github.com/qoolixiloop/qool-markdown-loop/wiki/add-images  
 
 
-[//]: # (github.com links of all other 'Wiki: pages.md')
+[1101] https://github.com/qoolixiloop/qool-python-loop "qool-python-loop"  
 
 
-[703]: https://github.com/qoolixiloop/qool-git-loop/wiki/a-.gitignore-template
+[1102] https://github.com/qoolixiloop/qool-python-loop/wiki "qool-python-loop/wiki"  
+💙Wiki Home: General Home page, no additions  
 
 
-[704]: https://github.com/qoolixiloop/qool-git-loop/wiki/commands-and-graphical-representation
+[1201] https://github.com/qoolixiloop/qool-springboot-loop "qool-springboot-loop"  
 
 
-[903]: https://github.com/qoolixiloop/qool-linux-loop/wiki/sed-in-a-nutshell
+[1202] https://github.com/qoolixiloop/qool-springboot-loop/wiki "qool-springboot-loop/wiki"  
+💙Wiki Home: General Home page, no additions  
 
 
-[904]: https://github.com/qoolixiloop/qool-linux-loop/wiki/bash-script-with-sed-to-learn-from-example
+[1301] https://github.com/qoolixiloop/qool-tmux-loop "qool-tmux-loop"  
 
 
-[905]: https://github.com/qoolixiloop/qool-linux-loop/wiki/grep-in-a-nutshell
+[1302] https://github.com/qoolixiloop/qool-tmux-loop/wiki "qool-tmux-loop/wiki"  
+💙Wiki Home: General Home page, no additions  
 
+[1303] https://github.com/qoolixiloop/qool-tmux-loop/wiki/pair-programming-with-tmate  
 
-[906]: https://github.com/qoolixiloop/qool-linux-loop/wiki/bash-script-with-grep-to-learn-from-example
 
+[1304] https://github.com/qoolixiloop/qool-tmux-loop/wiki/tmux-cheet-sheet  
 
-[907]: https://github.com/qoolixiloop/qool-linux-loop/wiki/cut-in-a-nutshell
 
+[1305] https://github.com/qoolixiloop/qool-tmux-loop/wiki/tmux-start-up-script  
 
-[1003]: https://github.com/qoolixiloop/qool-markdown-loop/wiki/browser-navigation-with-grip-running
 
+[1401] https://github.com/qoolixiloop/qool-vim-loop "qool-vim-loop"  
 
-[1004]: https://github.com/qoolixiloop/qool-markdown-loop/wiki/add-paypal-button
 
+[1402] https://github.com/qoolixiloop/qool-vim-loop/wiki "qool-vim-loop/wiki"  
+💙Wiki Home: General Home page, no additions  
 
-[1005]: https://github.com/qoolixiloop/qool-markdown-loop/wiki/add-images
 
+[1501] https://github.com/qoolixiloop/qool-.vimrc-loop "qool-.vimrc-loop"  
 
-[1303]: https://github.com/qoolixiloop/qool-tmux-loop/wiki/pair-programming-with-tmate
 
+[1502] https://github.com/qoolixiloop/qool-.vimrc-loop/wiki "qool-.vimrc-loop/wiki"  
+💙Wiki Home: General Home page, no additions  
 
-[1304]: https://github.com/qoolixiloop/qool-tmux-loop/wiki/tmux-cheet-sheet
-
-
-[1305]: https://github.com/qoolixiloop/qool-tmux-loop/wiki/tmux-start-up-script
-
-
-[1503]: https://github.com/qoolixiloop/qool-.vimrc-loop/wiki/My-.vimrc-configruation-file-explained-in-detail
+[1503] https://github.com/qoolixiloop/qool-.vimrc-loop/wiki/My-.vimrc-configruation-file-explained-in-detail
 
 
