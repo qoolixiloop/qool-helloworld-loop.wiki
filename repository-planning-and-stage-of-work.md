@@ -2,7 +2,7 @@
 <h2 align="center"> Planning and Stage of Work of all qoolixiloop GitHub Repositories and Sites </h2>
 
 
-**Color Code**  
+### Color Code  
 
 💫 whole page finished  
 🖤 not yet started  
@@ -14,9 +14,10 @@
 💓 high priority, visibly unfinished, urgend fix needed (e.g. coming soon, instead of ???)  
 
 
-**Repositories/Webpages**  
+### Repositories/Webpages  
 
-===========  
+------------------  
+#### helloworld  
 
 [101] https://github.com/qoolixiloop/qool-helloworld-loop "qool-helloworld-loop"  
 💓Code Readme: Just Template, with '???'  
@@ -29,7 +30,8 @@
 [103] https://github.com/qoolixiloop/qool-helloworld-loop/wiki/repository-planning-and-stage-of-work  
 💙Wiki Page: Needs updating from time to time  
 
-===========  
+------------------  
+#### angular2  
 
 [201] https://github.com/qoolixiloop/qool-angular2-loop "qool-angular2-loop"  
 💓Code Readme: Just Template, with '???'  
@@ -39,7 +41,8 @@
 💙Wiki Home: General Home page, no additions  
 🖤Pages: none  
 
-===========  
+------------------  
+#### awk  
 
 [301] https://github.com/qoolixiloop/qool-awk-loop "qool-awk-loop"  
 💓Code Readme: Just Template, with '???'  
@@ -56,7 +59,8 @@
 [304] https://github.com/qoolixiloop/qool-awk-loop/wiki/bash-script-with-awk-to-learn-from-example  
 🧡Wiki Page: Coming soon and About Me.  
 
-===========  
+------------------  
+#### bash  
 
 [401] https://github.com/qoolixiloop/qool-bash-loop "qool-bash-loop"  
 💓Code Readme: Just Template, with '???'  
@@ -97,7 +101,8 @@
 💚Buttons work: yes  
 💛Links work: not checked  
 
-===========  
+------------------  
+#### c  
 
 [501] https://github.com/qoolixiloop/qool-c-loop "qool-c-loop"  
 💓Code Readme: Just Template, with '???'  
@@ -107,7 +112,8 @@
 💙Wiki Home: General Home page, no additions  
 🖤Pages: none  
 
-===========  
+------------------  
+#### cv  
 
 [601] https://github.com/qoolixiloop/qool-cv-loop "qool-cv-loop"  
 💓Code Readme: Just Template, with '???'  
@@ -117,7 +123,8 @@
 💙Wiki Home: General Home page, no additions  
 🖤Pages: none  
 
-===========  
+------------------  
+#### git  
 
 [701] https://github.com/qoolixiloop/qool-git-loop "qool-git-loop"  
 💓Code Readme: Just Template, with '???'  
@@ -142,7 +149,8 @@
 💚Buttons work: yes  
 💛Links work: not checked  
 
-===========  
+------------------  
+#### java  
 
 [801] https://github.com/qoolixiloop/qool-java-loop "qool-java-loop"  
 💓Code Readme: Just Template, with '???'  
@@ -152,7 +160,8 @@
 💙Wiki Home: General Home page, no additions  
 🖤Pages: none  
 
-===========  
+------------------  
+#### linux  
 
 [901] https://github.com/qoolixiloop/qool-linux-loop "qool-linux-loop"  
 💓Code Readme: Just Template, with '???'  
@@ -209,7 +218,8 @@
 💚Buttons work: yes  
 💛Links work: not checked  
 
-===========  
+------------------  
+#### markdown  
 
 [1001] https://github.com/qoolixiloop/qool-markdown-loop "qool-markdown-loop"  
 💚Readme Page: looks very good, works as intended  
@@ -253,7 +263,8 @@
 💓Buttons work: no  
 💓Links work: no  
 
-===========  
+------------------  
+#### python  
 
 [1101] https://github.com/qoolixiloop/qool-python-loop "qool-python-loop"  
 💓Code Readme: Just Template, with '???'  
@@ -263,7 +274,8 @@
 💙Wiki Home: General Home page, no additions  
 🖤Pages: none  
 
-===========  
+------------------  
+#### springboot  
 
 [1201] https://github.com/qoolixiloop/qool-springboot-loop "qool-springboot-loop"  
 💓Code Readme: Just Template, with '???'  
@@ -273,7 +285,8 @@
 💙Wiki Home: General Home page, no additions  
 🖤Pages: none  
 
-===========  
+------------------  
+#### tmux  
 
 [1301] https://github.com/qoolixiloop/qool-tmux-loop "qool-tmux-loop"  
 💚Readme Page: looks very good, works as intended  
@@ -306,7 +319,8 @@
 💚Buttons work: yes  
 💛Links work: not checked  
 
-===========  
+------------------  
+#### vim  
 
 [1401] https://github.com/qoolixiloop/qool-vim-loop "qool-vim-loop"  
 💚Readme Page: looks very good, works as intended  
@@ -318,7 +332,8 @@
 💙Wiki Home: General Home page, no additions  
 🖤Pages: none  
 
-===========  
+------------------  
+#### .vimrc  
 
 [1501] https://github.com/qoolixiloop/qool-.vimrc-loop "qool-.vimrc-loop"  
 💚Readme Page: looks very good, works as intended  
@@ -332,6 +347,6 @@
 [1503] https://github.com/qoolixiloop/qool-.vimrc-loop/wiki/My-.vimrc-configruation-file-explained-in-detail
 🧡Wiki Page: Coming soon and About Me.  
 
-===========  
-
+------------------  
+qoolixiloop, 6. Dec. 2018
 
