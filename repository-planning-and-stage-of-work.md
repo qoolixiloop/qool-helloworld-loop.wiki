@@ -16,7 +16,7 @@
 
 ### Repositories/Webpages  
 
-------------------  
+-----------------  
 #### helloworld  
 <details>
 <summary> 📖  read more ... </summary>
@@ -476,7 +476,7 @@
 [1502] https://github.com/qoolixiloop/qool-.vimrc-loop/wiki "qool-.vimrc-loop/wiki"  
 💙Wiki Home: General Home page, no additions  
 
-[1503] https://github.com/qoolixiloop/qool-.vimrc-loop/wiki/My-.vimrc-configruation-file-explained-in-detail
+[1503] https://github.com/qoolixiloop/qool-.vimrc-loop/wiki/My-.vimrc-configruation-file-explained-in-detail  
 🧡Wiki Page: Coming soon and About Me.  
 
 ⭐
@@ -485,5 +485,5 @@
 </details>
 
 ------------------  
-qoolixiloop, 6. Dec. 2018
+qoolixiloop, 6. Dec. 2018  
 
