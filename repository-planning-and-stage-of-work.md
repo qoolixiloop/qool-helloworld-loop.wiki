@@ -282,7 +282,7 @@
 💛Links work: not checked  
 
 
-[908] https://github.com/qoolixiloop/qool-linux-loop/wiki/regex-cheetsheet
+[908] https://github.com/qoolixiloop/qool-linux-loop/wiki/regex-cheetsheet  
 💚Wiki Page: looks very good, works as intended  
 💜Layout: e.g. Icons part of tables  
 💚Pictures loading: yes  
@@ -291,7 +291,7 @@
 💛Links work: not checked  
 
 
-[908] https://github.com/qoolixiloop/qool-linux-loop/wiki/Unicode-code-points-vs-UTF-8-encoding
+[908] https://github.com/qoolixiloop/qool-linux-loop/wiki/Unicode-code-points-vs-UTF-8-encoding  
 💚Wiki Page: looks very good, works as intended  
 💚Buttons work: yes  
 💛Links work: not checked  
