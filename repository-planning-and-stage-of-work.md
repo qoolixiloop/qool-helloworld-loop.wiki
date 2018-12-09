@@ -242,12 +242,10 @@
 
 
 [903] https://github.com/qoolixiloop/qool-linux-loop/wiki/sed-in-a-nutshell  
-💓Wiki Page:unfinished  
-💓Sections unfinished  
-💓Pictures loading: no  
-💓Code loading: no  
-💓Buttons work: no  
-💓Links work: no  
+💚Wiki Page: looks very good, works as intended  
+💚Tables: look good  
+💚Buttons work: yes  
+💛Links work: not checked  
 
 
 [904] https://github.com/qoolixiloop/qool-linux-loop/wiki/bash-script-with-sed-to-learn-from-example  
@@ -477,7 +475,11 @@
 💙Wiki Home: General Home page, no additions  
 
 [1503] https://github.com/qoolixiloop/qool-.vimrc-loop/wiki/My-.vimrc-configruation-file-explained-in-detail  
-🧡Wiki Page: Coming soon and About Me.  
+💚Wiki Page: looks very good, works as intended  
+💚Buttons work: yes  
+💚Pictures loading: yes  
+💚Code loading: yes  
+💛Links work: not checked  
 
 ⭐
 
@@ -485,5 +487,5 @@
 </details>
 
 ------------------  
-qoolixiloop, 6. Dec. 2018  
+qoolixiloop, 9. Dec. 2018  
 
