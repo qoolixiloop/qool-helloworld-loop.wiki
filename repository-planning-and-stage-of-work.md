@@ -249,12 +249,11 @@
 
 
 [904] https://github.com/qoolixiloop/qool-linux-loop/wiki/bash-script-with-sed-to-learn-from-example  
-💓Wiki Page: unfinished  
-💓Sections unfinished  
-💓Pictures loading: no  
-💓Code loading: no  
-💓Buttons work: no  
-💓Links work: no  
+💚Wiki Page: looks very good, works as intended  
+💚Pictures loading: yes  
+💚Code loading: yes  
+💚Buttons work: yes  
+💛Links work: not checked  
 
 
 [905] https://github.com/qoolixiloop/qool-linux-loop/wiki/grep-in-a-nutshell  
