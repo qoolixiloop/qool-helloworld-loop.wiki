@@ -418,8 +418,8 @@
 
 
 [1304] https://github.com/qoolixiloop/qool-tmux-loop/wiki/tmux-cheet-sheet  
-💓Wiki Page: unfinished  
-💓Pictures loading: no pictures yet  
+💚Wiki Page: looks very good, works as intended  
+💚Pictures loading: yes  
 💚Buttons work: yes  
 💛Links work: not checked  
 
