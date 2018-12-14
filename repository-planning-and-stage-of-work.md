@@ -77,7 +77,11 @@
 
 
 [304] https://github.com/qoolixiloop/qool-awk-loop/wiki/bash-script-with-awk-to-learn-from-example  
-🧡Wiki Page: Coming soon and About Me.  
+💚 Wiki Page: looks very good, works as intended  
+💚Pictures loading: yes  
+💚Code loading: yes  
+💚Buttons work: yes  
+💛Links work: not checked  
 
 ⭐
 
