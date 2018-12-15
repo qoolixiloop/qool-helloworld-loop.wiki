@@ -76,7 +76,7 @@
 🧡Wiki Page: Coming soon and About Me.  
 
 
-[304] https://github.com/qoolixiloop/qool-awk-loop/wiki/bash-script-with-awk-to-learn-from-example  
+[304] https://github.com/qoolixiloop/qool-awk-loop/wiki/big-awk-script-to-learn-from-example
 💚 Wiki Page: looks very good, works as intended  
 💚Pictures loading: yes  
 💚Code loading: yes  
